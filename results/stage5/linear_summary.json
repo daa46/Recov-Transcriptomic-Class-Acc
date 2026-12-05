@@ -1,0 +1,90 @@
+{
+  "status": "outcome-blind external evaluation (retrospective public cohorts); predictions committed before labels",
+  "manifest_commit": "f59a83f2783eae0d4677b60b1969693cae626616",
+  "cohorts": 6,
+  "participants": 436,
+  "mean_ba": {
+    "FIXED": 0.5723148148148148,
+    "MIX": 0.7199676398337113,
+    "BG14": 0.7343542139077854
+  },
+  "median_auroc": 0.8992857142857142,
+  "auroc_by_cohort": {
+    "E-MTAB-5790": 0.670139,
+    "E-MTAB-6593": 0.75,
+    "GSE186582": 0.898571,
+    "GSE199906": 0.9,
+    "GSE215924": 0.953968,
+    "GSE68570": 0.9
+  },
+  "ranking_survives": true,
+  "material_cohorts": [
+    "E-MTAB-5790",
+    "E-MTAB-6593",
+    "GSE186582",
+    "GSE215924",
+    "GSE68570"
+  ],
+  "nonmaterial_cohorts": [
+    "GSE199906"
+  ],
+  "decision_rule": {
+    "MIX": {
+      "material_cohorts": [
+        "E-MTAB-5790",
+        "E-MTAB-6593",
+        "GSE186582",
+        "GSE215924",
+        "GSE68570"
+      ],
+      "median_R": 0.6647609147609148,
+      "harms": [],
+      "n_harms": 0,
+      "harm_allowance": 1,
+      "confirmed": true,
+      "evaluable": true,
+      "losses_any": [],
+      "losses_gt_0_05": [],
+      "abstained_or_failed": [
+        "E-MTAB-6593"
+      ]
+    },
+    "BG14": {
+      "material_cohorts": [
+        "E-MTAB-5790",
+        "E-MTAB-6593",
+        "GSE186582",
+        "GSE215924",
+        "GSE68570"
+      ],
+      "median_R": 0.6346153846153846,
+      "harms": [],
+      "n_harms": 0,
+      "harm_allowance": 1,
+      "confirmed": true,
+      "evaluable": true,
+      "losses_any": [],
+      "losses_gt_0_05": [],
+      "abstained_or_failed": []
+    }
+  },
+  "improved_by_criteria": {
+    "MIX": true,
+    "BG14": true
+  },
+  "category": "A",
+  "threshold_placement_share_material": {
+    "median": 0.41687074829931997,
+    "pooled": 0.4604749970163504
+  },
+  "reference_panel": {
+    "cohorts": [
+      "E-MTAB-5790",
+      "GSE186582",
+      "GSE199906",
+      "GSE215924"
+    ],
+    "unavailable_splits": 0,
+    "mix_abstentions": 133
+  }
+}

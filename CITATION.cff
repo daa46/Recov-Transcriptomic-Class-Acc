@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "Recovering Transcriptomic Classification Accuracy from Unlabelled Prediction Scores: code and results"
+type: software
+license: MIT
+repository-code: "https://github.com/daa46/Recov-Transcriptomic-Class-Acc"
+authors:
+  - family-names: Archer
+    given-names: Denali
+    affiliation: "Department of Genetics, University of Cambridge"
+  - family-names: Kelbel
+    given-names: Frederik
+    affiliation: "Department of Computing, Imperial College London"
+preferred-citation:
+  type: conference-paper
+  title: "Recovering Transcriptomic Classification Accuracy from Unlabelled Prediction Scores"
+  authors:
+    - family-names: Archer
+      given-names: Denali
+      affiliation: "Department of Genetics, University of Cambridge"
+    - family-names: Kelbel
+      given-names: Frederik
+      affiliation: "Department of Computing, Imperial College London"
+  collection-title: "AI2ASE Workshop at the AAAI Conference on Artificial Intelligence"
+  conference:
+    name: "AI2ASE Workshop at AAAI 2027"
+  year: 2027

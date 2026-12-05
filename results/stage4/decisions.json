@@ -1,0 +1,780 @@
+{
+  "rule": {
+    "material_loss": "BA_ceiling - BA_fixed >= 0.1 - 1e-09",
+    "harm": "BA_fixed - BA_MIX > 0.05 + 1e-09",
+    "confirmed": "median R over material-loss cohorts >= 0.5 and harms <= max(1, floor(0.1 * n_nonmaterial))",
+    "alarm_c": 1.5415424814867913
+  },
+  "decisions": {
+    "primary": {
+      "n_cohorts": 15,
+      "material_loss": [
+        "GSE230113",
+        "GSE261086",
+        "GSE266325",
+        "GSE280414",
+        "GSE36807",
+        "GSE74697"
+      ],
+      "nonmaterial": [
+        "GSE114286",
+        "GSE142582",
+        "GSE14905",
+        "GSE205748",
+        "GSE228122",
+        "GSE295540",
+        "GSE302831",
+        "GSE47944",
+        "GSE66511"
+      ],
+      "median_R": 0.8174603174603174,
+      "R_by_cohort": {
+        "GSE230113": 0.6666666666666664,
+        "GSE261086": 1.0,
+        "GSE266325": 0.3999999999999999,
+        "GSE280414": 1.0,
+        "GSE36807": 0.6904761904761906,
+        "GSE74697": 0.9444444444444444
+      },
+      "harm_by_cohort": {
+        "GSE114286": 0.0,
+        "GSE142582": 0.0,
+        "GSE14905": 0.00649350649350644,
+        "GSE205748": 0.0,
+        "GSE228122": 0.0,
+        "GSE295540": -0.08333333333333326,
+        "GSE302831": 0.0,
+        "GSE47944": 0.0,
+        "GSE66511": 0.0
+      },
+      "n_harm_gt_0.05": 0,
+      "harm_allowance": 1,
+      "criterion_R": true,
+      "criterion_harm": true,
+      "confirmed": true
+    },
+    "cd_only": {
+      "n_cohorts": 5,
+      "material_loss": [
+        "GSE230113",
+        "GSE261086",
+        "GSE266325",
+        "GSE36807"
+      ],
+      "nonmaterial": [
+        "GSE228122"
+      ],
+      "median_R": 0.6785714285714285,
+      "R_by_cohort": {
+        "GSE230113": 0.6666666666666664,
+        "GSE261086": 1.0,
+        "GSE266325": 0.3999999999999999,
+        "GSE36807": 0.6904761904761906
+      },
+      "harm_by_cohort": {
+        "GSE228122": 0.0
+      },
+      "n_harm_gt_0.05": 0,
+      "harm_allowance": 1,
+      "criterion_R": true,
+      "criterion_harm": true,
+      "confirmed": true
+    },
+    "pso_only": {
+      "n_cohorts": 10,
+      "material_loss": [
+        "GSE280414",
+        "GSE74697"
+      ],
+      "nonmaterial": [
+        "GSE114286",
+        "GSE142582",
+        "GSE14905",
+        "GSE205748",
+        "GSE295540",
+        "GSE302831",
+        "GSE47944",
+        "GSE66511"
+      ],
+      "median_R": 0.9722222222222222,
+      "R_by_cohort": {
+        "GSE280414": 1.0,
+        "GSE74697": 0.9444444444444444
+      },
+      "harm_by_cohort": {
+        "GSE114286": 0.0,
+        "GSE142582": 0.0,
+        "GSE14905": 0.00649350649350644,
+        "GSE205748": 0.0,
+        "GSE295540": -0.08333333333333326,
+        "GSE302831": 0.0,
+        "GSE47944": 0.0,
+        "GSE66511": 0.0
+      },
+      "n_harm_gt_0.05": 0,
+      "harm_allowance": 1,
+      "criterion_R": true,
+      "criterion_harm": true,
+      "confirmed": true
+    },
+    "size_ge_16": {
+      "n_cohorts": 10,
+      "material_loss": [
+        "GSE230113",
+        "GSE261086",
+        "GSE266325",
+        "GSE36807",
+        "GSE74697"
+      ],
+      "nonmaterial": [
+        "GSE114286",
+        "GSE14905",
+        "GSE205748",
+        "GSE228122",
+        "GSE66511"
+      ],
+      "median_R": 0.6904761904761906,
+      "R_by_cohort": {
+        "GSE230113": 0.6666666666666664,
+        "GSE261086": 1.0,
+        "GSE266325": 0.3999999999999999,
+        "GSE36807": 0.6904761904761906,
+        "GSE74697": 0.9444444444444444
+      },
+      "harm_by_cohort": {
+        "GSE114286": 0.0,
+        "GSE14905": 0.00649350649350644,
+        "GSE205748": 0.0,
+        "GSE228122": 0.0,
+        "GSE66511": 0.0
+      },
+      "n_harm_gt_0.05": 0,
+      "harm_allowance": 1,
+      "criterion_R": true,
+      "criterion_harm": true,
+      "confirmed": true
+    },
+    "size_lt_16": {
+      "n_cohorts": 5,
+      "material_loss": [
+        "GSE280414"
+      ],
+      "nonmaterial": [
+        "GSE142582",
+        "GSE295540",
+        "GSE302831",
+        "GSE47944"
+      ],
+      "median_R": 1.0,
+      "R_by_cohort": {
+        "GSE280414": 1.0
+      },
+      "harm_by_cohort": {
+        "GSE142582": 0.0,
+        "GSE295540": -0.08333333333333326,
+        "GSE302831": 0.0,
+        "GSE47944": 0.0
+      },
+      "n_harm_gt_0.05": 0,
+      "harm_allowance": 1,
+      "criterion_R": true,
+      "criterion_harm": true,
+      "confirmed": true
+    },
+    "without_non_count_normalisation": {
+      "n_cohorts": 12,
+      "material_loss": [
+        "GSE230113",
+        "GSE266325",
+        "GSE280414",
+        "GSE36807"
+      ],
+      "nonmaterial": [
+        "GSE114286",
+        "GSE142582",
+        "GSE14905",
+        "GSE205748",
+        "GSE295540",
+        "GSE302831",
+        "GSE47944",
+        "GSE66511"
+      ],
+      "median_R": 0.6785714285714285,
+      "R_by_cohort": {
+        "GSE230113": 0.6666666666666664,
+        "GSE266325": 0.3999999999999999,
+        "GSE280414": 1.0,
+        "GSE36807": 0.6904761904761906
+      },
+      "harm_by_cohort": {
+        "GSE114286": 0.0,
+        "GSE142582": 0.0,
+        "GSE14905": 0.00649350649350644,
+        "GSE205748": 0.0,
+        "GSE295540": -0.08333333333333326,
+        "GSE302831": 0.0,
+        "GSE47944": 0.0,
+        "GSE66511": 0.0
+      },
+      "n_harm_gt_0.05": 0,
+      "harm_allowance": 1,
+      "criterion_R": true,
+      "criterion_harm": true,
+      "confirmed": true
+    },
+    "one_per_related_centre": {
+      "n_cohorts": 15,
+      "material_loss": [
+        "GSE230113",
+        "GSE261086",
+        "GSE266325",
+        "GSE280414",
+        "GSE36807",
+        "GSE74697"
+      ],
+      "nonmaterial": [
+        "GSE114286",
+        "GSE142582",
+        "GSE14905",
+        "GSE205748",
+        "GSE228122",
+        "GSE295540",
+        "GSE302831",
+        "GSE47944",
+        "GSE66511"
+      ],
+      "median_R": 0.8174603174603174,
+      "R_by_cohort": {
+        "GSE230113": 0.6666666666666664,
+        "GSE261086": 1.0,
+        "GSE266325": 0.3999999999999999,
+        "GSE280414": 1.0,
+        "GSE36807": 0.6904761904761906,
+        "GSE74697": 0.9444444444444444
+      },
+      "harm_by_cohort": {
+        "GSE114286": 0.0,
+        "GSE142582": 0.0,
+        "GSE14905": 0.00649350649350644,
+        "GSE205748": 0.0,
+        "GSE228122": 0.0,
+        "GSE295540": -0.08333333333333326,
+        "GSE302831": 0.0,
+        "GSE47944": 0.0,
+        "GSE66511": 0.0
+      },
+      "n_harm_gt_0.05": 0,
+      "harm_allowance": 1,
+      "criterion_R": true,
+      "criterion_harm": true,
+      "confirmed": true
+    },
+    "cd_active_or_inflamed_only": {
+      "n_cohorts": 2,
+      "material_loss": [
+        "GSE230113",
+        "GSE261086__inflamed"
+      ],
+      "nonmaterial": [],
+      "median_R": 0.8333333333333333,
+      "R_by_cohort": {
+        "GSE230113": 0.6666666666666664,
+        "GSE261086__inflamed": 1.0
+      },
+      "harm_by_cohort": {},
+      "n_harm_gt_0.05": 0,
+      "harm_allowance": 1,
+      "criterion_R": true,
+      "criterion_harm": true,
+      "confirmed": true
+    },
+    "P-PCA_primary": {
+      "n_cohorts": 15,
+      "material_loss": [
+        "GSE114286",
+        "GSE14905",
+        "GSE228122",
+        "GSE230113",
+        "GSE261086",
+        "GSE266325",
+        "GSE280414",
+        "GSE36807",
+        "GSE74697"
+      ],
+      "nonmaterial": [
+        "GSE142582",
+        "GSE205748",
+        "GSE295540",
+        "GSE302831",
+        "GSE47944",
+        "GSE66511"
+      ],
+      "median_R": 0.9291338582677166,
+      "R_by_cohort": {
+        "GSE114286": 1.0,
+        "GSE14905": 1.0,
+        "GSE228122": 0.0,
+        "GSE230113": 0.0,
+        "GSE261086": 1.0,
+        "GSE266325": 0.5,
+        "GSE280414": 0.0,
+        "GSE36807": 1.0,
+        "GSE74697": 0.9291338582677166
+      },
+      "harm_by_cohort": {
+        "GSE142582": 0.0,
+        "GSE205748": 0.0,
+        "GSE295540": -0.08333333333333326,
+        "GSE302831": -0.02083333333333326,
+        "GSE47944": 0.0,
+        "GSE66511": 0.0
+      },
+      "n_harm_gt_0.05": 0,
+      "harm_allowance": 1,
+      "criterion_R": true,
+      "criterion_harm": true,
+      "confirmed": true
+    }
+  },
+  "sets": {
+    "primary": [
+      "GSE114286",
+      "GSE142582",
+      "GSE14905",
+      "GSE205748",
+      "GSE228122",
+      "GSE230113",
+      "GSE261086",
+      "GSE266325",
+      "GSE280414",
+      "GSE295540",
+      "GSE302831",
+      "GSE36807",
+      "GSE47944",
+      "GSE66511",
+      "GSE74697"
+    ],
+    "cd_only": [
+      "GSE228122",
+      "GSE230113",
+      "GSE261086",
+      "GSE266325",
+      "GSE36807"
+    ],
+    "pso_only": [
+      "GSE114286",
+      "GSE142582",
+      "GSE14905",
+      "GSE205748",
+      "GSE280414",
+      "GSE295540",
+      "GSE302831",
+      "GSE47944",
+      "GSE66511",
+      "GSE74697"
+    ],
+    "size_ge_16": [
+      "GSE114286",
+      "GSE14905",
+      "GSE205748",
+      "GSE228122",
+      "GSE230113",
+      "GSE261086",
+      "GSE266325",
+      "GSE36807",
+      "GSE66511",
+      "GSE74697"
+    ],
+    "size_lt_16": [
+      "GSE142582",
+      "GSE280414",
+      "GSE295540",
+      "GSE302831",
+      "GSE47944"
+    ],
+    "without_non_count_normalisation": [
+      "GSE114286",
+      "GSE142582",
+      "GSE14905",
+      "GSE205748",
+      "GSE230113",
+      "GSE266325",
+      "GSE280414",
+      "GSE295540",
+      "GSE302831",
+      "GSE36807",
+      "GSE47944",
+      "GSE66511"
+    ],
+    "one_per_related_centre": [
+      "GSE114286",
+      "GSE142582",
+      "GSE14905",
+      "GSE205748",
+      "GSE228122",
+      "GSE230113",
+      "GSE261086",
+      "GSE266325",
+      "GSE280414",
+      "GSE295540",
+      "GSE302831",
+      "GSE36807",
+      "GSE47944",
+      "GSE66511",
+      "GSE74697"
+    ],
+    "cd_active_or_inflamed_only": [
+      "GSE230113",
+      "GSE261086__inflamed"
+    ]
+  },
+  "alarm": {
+    "alarm_primary": {
+      "flagged_material": 4,
+      "n_material": 6,
+      "false_alarms": 4,
+      "n_nonmaterial": 9
+    },
+    "alarm_secondary": {
+      "flagged_material": 1,
+      "n_material": 6,
+      "false_alarms": 1,
+      "n_nonmaterial": 9
+    }
+  },
+  "comparators_primary": [
+    {
+      "method": "FIXED",
+      "n_cohorts": 15,
+      "mean_ba": 0.8267969067969069,
+      "n_material": 6,
+      "n_nonmaterial": 9,
+      "pooled_R": NaN,
+      "median_R": NaN,
+      "n_harm_gt_0_05": null,
+      "harm_allowance": null
+    },
+    {
+      "method": "MIX",
+      "n_cohorts": 15,
+      "mean_ba": 0.9172644947644947,
+      "n_material": 6,
+      "n_nonmaterial": 9,
+      "pooled_R": 0.8020904057452687,
+      "median_R": 0.8174603174603174,
+      "n_harm_gt_0_05": 0,
+      "harm_allowance": 1
+    },
+    {
+      "method": "QNT",
+      "n_cohorts": 15,
+      "mean_ba": 0.8895405982905982,
+      "n_material": 6,
+      "n_nonmaterial": 9,
+      "pooled_R": 0.8445248773584004,
+      "median_R": 0.925925925925926,
+      "n_harm_gt_0_05": 4,
+      "harm_allowance": 1
+    },
+    {
+      "method": "CBT",
+      "n_cohorts": 15,
+      "mean_ba": 0.9002406852406852,
+      "n_material": 6,
+      "n_nonmaterial": 9,
+      "pooled_R": 0.739435609574173,
+      "median_R": 0.6970899470899472,
+      "n_harm_gt_0_05": 2,
+      "harm_allowance": 1
+    },
+    {
+      "method": "CAL2",
+      "n_cohorts": 15,
+      "mean_ba": 0.6021296296296297,
+      "n_material": 6,
+      "n_nonmaterial": 9,
+      "pooled_R": 0.1073030323314812,
+      "median_R": -0.08333333333333329,
+      "n_harm_gt_0_05": 9,
+      "harm_allowance": 1
+    },
+    {
+      "method": "CAL1",
+      "n_cohorts": 15,
+      "mean_ba": 0.8277737077737078,
+      "n_material": 6,
+      "n_nonmaterial": 9,
+      "pooled_R": 0.02409799852734452,
+      "median_R": 0.0,
+      "n_harm_gt_0_05": 0,
+      "harm_allowance": 1
+    }
+  ],
+  "probability_quality_primary": [
+    {
+      "metric": "brier_50",
+      "method": "MIX",
+      "n_cohorts": 15,
+      "mean_fixed": 0.1493626086376821,
+      "mean_method": 0.07571038161495028,
+      "mean_diff": -0.07365222702273183,
+      "median_diff": -0.012984290618481985,
+      "n_method_lower": 14,
+      "n_method_higher": 0,
+      "n_equal": 1
+    },
+    {
+      "metric": "nll_50",
+      "method": "MIX",
+      "n_cohorts": 15,
+      "mean_fixed": 0.7677397085915126,
+      "mean_method": 0.37500450746768677,
+      "mean_diff": -0.3927352011238258,
+      "median_diff": -0.07432504868671563,
+      "n_method_lower": 14,
+      "n_method_higher": 0,
+      "n_equal": 1
+    }
+  ],
+  "flagged_subgroups": {
+    "ffpe": {
+      "flags": [
+        "ffpe"
+      ],
+      "cohorts": [
+        "GSE280414"
+      ],
+      "n_cohorts": 1,
+      "material_loss": [
+        "GSE280414"
+      ],
+      "nonmaterial": [],
+      "median_R": 1.0,
+      "R_by_cohort": {
+        "GSE280414": 1.0
+      },
+      "harm_by_cohort": {},
+      "n_harm_gt_0.05": 0,
+      "harm_allowance": 1,
+      "criterion_R": true,
+      "criterion_harm": true,
+      "confirmed": true
+    },
+    "scalp": {
+      "flags": [
+        "scalp"
+      ],
+      "cohorts": [],
+      "n_cohorts": 0,
+      "material_loss": [],
+      "nonmaterial": [],
+      "median_R": NaN,
+      "R_by_cohort": {},
+      "harm_by_cohort": {},
+      "n_harm_gt_0.05": 0,
+      "harm_allowance": 1,
+      "criterion_R": null,
+      "criterion_harm": true,
+      "confirmed": false
+    },
+    "psoriatic_arthritis_plaques": {
+      "flags": [
+        "psoriatic_arthritis_plaques"
+      ],
+      "cohorts": [
+        "GSE205748"
+      ],
+      "n_cohorts": 1,
+      "material_loss": [],
+      "nonmaterial": [
+        "GSE205748"
+      ],
+      "median_R": NaN,
+      "R_by_cohort": {},
+      "harm_by_cohort": {
+        "GSE205748": 0.0
+      },
+      "n_harm_gt_0.05": 0,
+      "harm_allowance": 1,
+      "criterion_R": null,
+      "criterion_harm": true,
+      "confirmed": false
+    },
+    "surgical_or_cancer_adjacent_controls": {
+      "flags": [
+        "surgical_controls",
+        "cancer_adjacent_controls"
+      ],
+      "cohorts": [
+        "GSE261086"
+      ],
+      "n_cohorts": 1,
+      "material_loss": [
+        "GSE261086"
+      ],
+      "nonmaterial": [],
+      "median_R": 1.0,
+      "R_by_cohort": {
+        "GSE261086": 1.0
+      },
+      "harm_by_cohort": {},
+      "n_harm_gt_0.05": 0,
+      "harm_allowance": 1,
+      "criterion_R": true,
+      "criterion_harm": true,
+      "confirmed": true
+    },
+    "paediatric": {
+      "flags": [
+        "paediatric",
+        "includes_paediatric_participants"
+      ],
+      "cohorts": [
+        "GSE114286",
+        "GSE228122",
+        "GSE266325"
+      ],
+      "n_cohorts": 3,
+      "material_loss": [
+        "GSE266325"
+      ],
+      "nonmaterial": [
+        "GSE114286",
+        "GSE228122"
+      ],
+      "median_R": 0.3999999999999999,
+      "R_by_cohort": {
+        "GSE266325": 0.3999999999999999
+      },
+      "harm_by_cohort": {
+        "GSE114286": 0.0,
+        "GSE228122": 0.0
+      },
+      "n_harm_gt_0.05": 0,
+      "harm_allowance": 1,
+      "criterion_R": false,
+      "criterion_harm": true,
+      "confirmed": false
+    },
+    "rectum_only": {
+      "flags": [
+        "rectum_only"
+      ],
+      "cohorts": [
+        "GSE228122",
+        "GSE266325"
+      ],
+      "n_cohorts": 2,
+      "material_loss": [
+        "GSE266325"
+      ],
+      "nonmaterial": [
+        "GSE228122"
+      ],
+      "median_R": 0.3999999999999999,
+      "R_by_cohort": {
+        "GSE266325": 0.3999999999999999
+      },
+      "harm_by_cohort": {
+        "GSE228122": 0.0
+      },
+      "n_harm_gt_0.05": 0,
+      "harm_allowance": 1,
+      "criterion_R": false,
+      "criterion_harm": true,
+      "confirmed": false
+    },
+    "cd_uninflamed_or_unknown_activity": {
+      "flags": [
+        "cd_activity_uninflamed",
+        "cd_activity_unknown"
+      ],
+      "cohorts": [
+        "GSE228122",
+        "GSE266325",
+        "GSE36807"
+      ],
+      "n_cohorts": 3,
+      "material_loss": [
+        "GSE266325",
+        "GSE36807"
+      ],
+      "nonmaterial": [
+        "GSE228122"
+      ],
+      "median_R": 0.5452380952380953,
+      "R_by_cohort": {
+        "GSE266325": 0.3999999999999999,
+        "GSE36807": 0.6904761904761906
+      },
+      "harm_by_cohort": {
+        "GSE228122": 0.0
+      },
+      "n_harm_gt_0.05": 0,
+      "harm_allowance": 1,
+      "criterion_R": true,
+      "criterion_harm": true,
+      "confirmed": true
+    },
+    "non_count_normalisation": {
+      "flags": [
+        "non_count_normalisation"
+      ],
+      "cohorts": [
+        "GSE228122",
+        "GSE261086",
+        "GSE74697"
+      ],
+      "n_cohorts": 3,
+      "material_loss": [
+        "GSE261086",
+        "GSE74697"
+      ],
+      "nonmaterial": [
+        "GSE228122"
+      ],
+      "median_R": 0.9722222222222222,
+      "R_by_cohort": {
+        "GSE261086": 1.0,
+        "GSE74697": 0.9444444444444444
+      },
+      "harm_by_cohort": {
+        "GSE228122": 0.0
+      },
+      "n_harm_gt_0.05": 0,
+      "harm_allowance": 1,
+      "criterion_R": true,
+      "criterion_harm": true,
+      "confirmed": true
+    }
+  },
+  "analysis_status": "prospective_stage4",
+  "predictions_sha256": "e6ab7ae31144668c52dbc7b29d6331d4a2fd6dfde0ed1ffc8b4b36482a6274e9",
+  "bound_files": {
+    "docs/revision/stage4_protocol.md": "62765ad1446a6ac60afe8e2fe07b9438ea9912f02956fe49409301e18297607e",
+    "scripts/revision_stage4_score.py": "f9c64528fe6894741361114f2c7eb594d137d591af1aa0f3d8ecb7920784b425",
+    "src/cohort_shift/revision/stage4_scoring.py": "50411fd8c6f60a4ec9fa277753027e3fa4e8c275649de24552429b31ae5b05f2",
+    "docs/revision/stage4_preparation_ledger.csv": "bbc8ec4e07a759c8dd3f3bb06be898dd4bf68156321d0648806091316f566e5c",
+    "src/cohort_shift/revision/core.py": "a1a3f5b157e604e91686eb710842da548d98b5fceb920bfc7868e374ccb84de1",
+    "src/cohort_shift/revision/pipelines.py": "a2bd79cee0bc66822d636c2aebaf7494e25e79d3ba664ceb4388d24c1f9056cc",
+    "configs/stage4_dev/psoriasis_skin.yaml": "92604049f850925e86b0dd0a6e244d0244ce1f7272840bf3ce93014effcc431c",
+    "configs/stage4_dev/cd_colon.yaml": "35f9ef7f0f6df2690c2b9d1310ad405c868b8995f3c78ab14e3dc6c1a1f96ed7",
+    "data/processed/stage4/psoriasis_skin.csv.gz": "7bee57204952c10a67a1d184dcaf82c2463b692c4330b7b5fe7097612f98171f",
+    "data/processed/stage4/cd_colon.csv.gz": "d14f3be0b63cf66f38e11d6be5b9cdb9d91c7810603f9b9afa9a6ea5a5ac503f",
+    "results/revision/stage4/development/calibrator_parameters.csv": "8a2212cded3f78d11d28e0ac6b0e8a94e56daa42e7b631362a16107b07923b8f",
+    "results/revision/stage4/development/source_crossfit_participants.csv": "cc7dfd33455ee747accda071810e68fabe21e2e5f53a4879549155f310426e79",
+    "results/revision/stage4/development/final_models.csv": "6b17beaf612d4d1b867defab79594e64f88c4ca837119bcbb4861bb90dc25416",
+    "results/revision/alarm/alarm_summary.json": "5bc66c914c1e6886e4135e9bf31c2bc3625545762e66749fb82b089f5db947a9"
+  },
+  "restricted_variants": [
+    {
+      "cohort": "GSE261086__inflamed",
+      "source_cohort": "GSE261086",
+      "n_samples_kept": 16,
+      "n_samples_dropped": 8,
+      "n_case_participants": 8,
+      "n_control_participants": 8,
+      "status": "evaluated"
+    }
+  ]
+}

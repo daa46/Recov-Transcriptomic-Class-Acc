@@ -1,0 +1,15 @@
+stage,task,accession,n_gene_list,n_mapped,coverage,source,cross_check_source,cross_check_abs_diff
+D,ra_synovium,GSE55235,11050,11050,1.0,counted in data/processed/ra_synovium.csv.gz (gene columns with a finite value in the study),data/manifests/task_manifest.csv: n_common_entrez_genes / gene columns,0.0
+D,ra_synovium,GSE77298,11050,11050,1.0,counted in data/processed/ra_synovium.csv.gz (gene columns with a finite value in the study),data/manifests/task_manifest.csv: n_common_entrez_genes / gene columns,0.0
+D,ra_synovium,GSE89408,11050,11050,1.0,counted in data/processed/ra_synovium.csv.gz (gene columns with a finite value in the study),data/manifests/task_manifest.csv: n_common_entrez_genes / gene columns,0.0
+D,ad_skin,GSE32924,12502,12502,1.0,counted in data/processed/ad_skin.csv.gz (gene columns with a finite value in the study),data/manifests/task_manifest.csv: n_common_entrez_genes / gene columns,0.0
+D,ad_skin,GSE36842,12502,12502,1.0,counted in data/processed/ad_skin.csv.gz (gene columns with a finite value in the study),data/manifests/task_manifest.csv: n_common_entrez_genes / gene columns,0.0
+D,ad_skin,GSE6012,12502,12502,1.0,counted in data/processed/ad_skin.csv.gz (gene columns with a finite value in the study),data/manifests/task_manifest.csv: n_common_entrez_genes / gene columns,0.0
+D,active_uc_colon,GSE38713,16967,16967,1.0,counted in data/processed/active_uc_colon.csv.gz (gene columns with a finite value in the study),data/manifests/task_manifest.csv: n_common_entrez_genes / gene columns,0.0
+D,active_uc_colon,GSE75214,16967,16967,1.0,counted in data/processed/active_uc_colon.csv.gz (gene columns with a finite value in the study),data/manifests/task_manifest.csv: n_common_entrez_genes / gene columns,0.0
+D,active_uc_colon,GSE87466,16967,16967,1.0,counted in data/processed/active_uc_colon.csv.gz (gene columns with a finite value in the study),data/manifests/task_manifest.csv: n_common_entrez_genes / gene columns,0.0
+E (Stage 1),ra_synovium,GSE12021,11050,11050,1.0,data/external/manifests/external_preprocessing.csv: mapping_coverage,counted in data/external/processed/ra_synovium.csv.gz,0.0
+E (Stage 1),ad_skin,GSE60709,12502,11870,0.949448088306,data/external/manifests/external_preprocessing.csv: mapping_coverage,counted in data/external/processed/ad_skin.csv.gz,1.290079154614432e-13
+E (Stage 1),active_uc_colon,GSE53306,16967,15293,0.901337891201,data/external/manifests/external_preprocessing.csv: mapping_coverage,counted in data/external/processed/active_uc_colon.csv.gz,4.342082249308987e-13
+E (Stage 2),ad_skin,GSE121212,12502,10911,0.8727403615421532,data/stage2/manifests/stage2_preprocessing.csv: mapping_coverage,counted in data/stage2/processed/GSE121212_features.csv.gz,1.1102230246251565e-16
+E (Stage 2),active_uc_colon,GSE224758,16967,16305,0.9609830848116931,data/stage2/manifests/stage2_preprocessing.csv: mapping_coverage,counted in data/stage2/processed/GSE224758_features.csv.gz,1.1102230246251565e-16

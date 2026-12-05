@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recalibration"
+version = "1.0.0"
+description = "Recovering transcriptomic classification accuracy from unlabelled prediction scores"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "matplotlib"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["recalibration"]
+package-dir = {"recalibration" = "src"}
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

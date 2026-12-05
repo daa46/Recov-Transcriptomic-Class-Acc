@@ -1,0 +1,10 @@
+method,set,n_cohorts,mean_ba,pooled_R,n_harm_gt_0_05,n_nonmaterial,mean_ba_3dp,pooled_R_2dp,harms,harm_cohorts,harm_boundary_cohorts,harms_exact_rule,source
+ZCR,E,5,0.8480767891952101,0.6038421599169264,0,2,0.848,0.60,0/2,,,,results/revision/ladder_native/ladder_native.csv (restated)
+ZCR,Stage 3,22,0.8636628317668777,0.731845644783557,2,7,0.864,0.73,2/7,GSE13367;GSE178753,GSE13367,1/7,this analysis
+ZCR,Stage 4,15,0.8574653124653123,0.6990332112495578,5,9,0.857,0.70,5/9,GSE114286;GSE142582;GSE14905;GSE228122;GSE302831,,5/9,this analysis
+EM,E,5,0.7222222222222222,0.0,0,2,0.722,0.00,0/2,,,,results/revision/negative_control_em/em_summary.csv (restated)
+EM,Stage 3,22,0.6516247276115696,-0.03762264958693311,2,7,0.652,-0.04,2/7,,,,results/revision/negative_control_em/em_summary.csv (restated)
+EM,Stage 4,15,0.8100529100529101,-0.09023361670794568,1,9,0.810,-0.09,1/9,GSE228122,,1/9,this analysis
+EM_train,E,5,0.6009259259259259,-0.21806853582554522,1,2,0.601,-0.22,1/2,,,,results/revision/negative_control_em/em_summary.csv (restated)
+EM_train,Stage 3,22,0.6474226414076037,-0.030022627242697296,3,7,0.647,-0.03,3/7,,,,results/revision/negative_control_em/em_summary.csv (restated)
+EM_train,Stage 4,15,0.8171957671957674,-0.09023361670794568,1,9,0.817,-0.09,1/9,GSE228122,,1/9,this analysis

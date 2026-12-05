@@ -1,0 +1,246 @@
+{
+  "stages": {
+    "3": {
+      "cohorts": 22,
+      "participants": 1404,
+      "mean_ba": {
+        "TPF_FROZEN": 0.7965221816320553,
+        "TPF_MIX": 0.9123825985291333,
+        "TPF_BG14": 0.9053361552678413,
+        "PEXP_FROZEN": 0.682892358268298,
+        "PEXP_MIX": 0.8818850690173687,
+        "PEXP_BG14": 0.8849041887620104
+      },
+      "TPF_material_cohorts": [
+        "GSE109142",
+        "GSE114527",
+        "GSE117993",
+        "GSE128682",
+        "GSE193677",
+        "GSE232127",
+        "GSE243625",
+        "GSE42911",
+        "GSE5667",
+        "GSE66407",
+        "GSE75890",
+        "GSE97012"
+      ],
+      "TPF_n_material": 12,
+      "TPF_n_nonmaterial": 10,
+      "TPF_MIX": {
+        "harms": [],
+        "n_harms": 0,
+        "harm_allowance": 1,
+        "losses_gt_0_05_any_cohort": [],
+        "median_R_material": 0.8713386375753599,
+        "pooled_R_material": 0.7291908923004957,
+        "original_rule_met_descriptive": true,
+        "abstained_or_failed": [
+          "GSE42911"
+        ]
+      },
+      "TPF_BG14": {
+        "harms": [],
+        "n_harms": 0,
+        "harm_allowance": 1,
+        "losses_gt_0_05_any_cohort": [],
+        "median_R_material": 0.7492398099378372,
+        "pooled_R_material": 0.6734705751310464,
+        "original_rule_met_descriptive": true,
+        "abstained_or_failed": []
+      },
+      "PEXP_material_cohorts": [
+        "GSE109142",
+        "GSE114527",
+        "GSE117993",
+        "GSE128682",
+        "GSE182740",
+        "GSE193677",
+        "GSE232127",
+        "GSE243625",
+        "GSE256050",
+        "GSE42911",
+        "GSE5667",
+        "GSE66407",
+        "GSE75890",
+        "GSE83687",
+        "GSE9452",
+        "GSE97012"
+      ],
+      "PEXP_n_material": 16,
+      "PEXP_n_nonmaterial": 6,
+      "PEXP_MIX": {
+        "harms": [
+          "GSE178753"
+        ],
+        "n_harms": 1,
+        "harm_allowance": 1,
+        "losses_gt_0_05_any_cohort": [
+          "GSE178753"
+        ],
+        "median_R_material": 0.8934025575988163,
+        "pooled_R_material": 0.7904416767839644,
+        "original_rule_met_descriptive": true,
+        "abstained_or_failed": [
+          "GSE256050",
+          "GSE42911",
+          "GSE97012"
+        ]
+      },
+      "PEXP_BG14": {
+        "harms": [
+          "GSE193309",
+          "GSE206171"
+        ],
+        "n_harms": 2,
+        "harm_allowance": 1,
+        "losses_gt_0_05_any_cohort": [
+          "GSE193309",
+          "GSE206171"
+        ],
+        "median_R_material": 0.8817771084337349,
+        "pooled_R_material": 0.7961141138729577,
+        "original_rule_met_descriptive": false,
+        "abstained_or_failed": []
+      },
+      "TPF_threshold_placement_share_material": {
+        "median": 0.883766233766234,
+        "pooled": 0.784525961088869
+      },
+      "PEXP_record_material_cohorts_frozen_code": [
+        "GSE109142",
+        "GSE114527",
+        "GSE117993",
+        "GSE128682",
+        "GSE182740",
+        "GSE193677",
+        "GSE232127",
+        "GSE243625",
+        "GSE256050",
+        "GSE42911",
+        "GSE5667",
+        "GSE75890",
+        "GSE83687",
+        "GSE9452",
+        "GSE97012"
+      ],
+      "mean_auroc": {
+        "TPF": 0.9699070179432575,
+        "PEXP": 0.9461937772497074
+      }
+    },
+    "4": {
+      "cohorts": 15,
+      "participants": 318,
+      "mean_ba": {
+        "TPF_FROZEN": 0.7889051689051688,
+        "TPF_MIX": 0.9206591556591556,
+        "TPF_BG14": 0.9114199689199688,
+        "PEXP_FROZEN": 0.8267969067969069,
+        "PEXP_MIX": 0.9172644947644947,
+        "PEXP_BG14": 0.9142486217486218
+      },
+      "TPF_material_cohorts": [
+        "GSE114286",
+        "GSE142582",
+        "GSE14905",
+        "GSE205748",
+        "GSE228122",
+        "GSE280414",
+        "GSE302831",
+        "GSE74697"
+      ],
+      "TPF_n_material": 8,
+      "TPF_n_nonmaterial": 7,
+      "TPF_MIX": {
+        "harms": [],
+        "n_harms": 0,
+        "harm_allowance": 1,
+        "losses_gt_0_05_any_cohort": [],
+        "median_R_material": 0.9403409090909092,
+        "pooled_R_material": 0.8535297105129508,
+        "original_rule_met_descriptive": true,
+        "abstained_or_failed": []
+      },
+      "TPF_BG14": {
+        "harms": [],
+        "n_harms": 0,
+        "harm_allowance": 1,
+        "losses_gt_0_05_any_cohort": [],
+        "median_R_material": 0.9234625668449198,
+        "pooled_R_material": 0.8443456915523955,
+        "original_rule_met_descriptive": true,
+        "abstained_or_failed": []
+      },
+      "PEXP_material_cohorts": [
+        "GSE230113",
+        "GSE261086",
+        "GSE266325",
+        "GSE280414",
+        "GSE36807",
+        "GSE74697"
+      ],
+      "PEXP_n_material": 6,
+      "PEXP_n_nonmaterial": 9,
+      "PEXP_MIX": {
+        "harms": [],
+        "n_harms": 0,
+        "harm_allowance": 1,
+        "losses_gt_0_05_any_cohort": [],
+        "median_R_material": 0.8174603174603174,
+        "pooled_R_material": 0.8020904057452689,
+        "original_rule_met_descriptive": true,
+        "abstained_or_failed": [
+          "GSE228122"
+        ]
+      },
+      "PEXP_BG14": {
+        "harms": [],
+        "n_harms": 0,
+        "harm_allowance": 1,
+        "losses_gt_0_05_any_cohort": [],
+        "median_R_material": 0.8055555555555556,
+        "pooled_R_material": 0.7841890354106701,
+        "original_rule_met_descriptive": true,
+        "abstained_or_failed": []
+      },
+      "TPF_threshold_placement_share_material": {
+        "median": 0.9210858585858586,
+        "pooled": 0.6971946710487706
+      },
+      "PEXP_record_material_cohorts_frozen_code": [
+        "GSE230113",
+        "GSE261086",
+        "GSE266325",
+        "GSE280414",
+        "GSE36807",
+        "GSE74697"
+      ],
+      "mean_auroc": {
+        "TPF": 0.9563943155609823,
+        "PEXP": 0.947204606093495
+      }
+    }
+  },
+  "checks": {
+    "stage3_PEXP_FROZEN_max_abs_diff_vs_record": 1.1102230246251565e-16,
+    "stage3_PEXP_MIX_max_abs_diff_vs_record": 1.1102230246251565e-16,
+    "stage4_PEXP_FROZEN_max_abs_diff_vs_record": 1.1102230246251565e-16,
+    "stage4_PEXP_MIX_max_abs_diff_vs_record": 0.0,
+    "PEXP_BG14_max_abs_diff_vs_bg14_branch": 1.1102230246251565e-16
+  },
+  "reference_panel": {
+    "pexp_matches_stored_panel_max_abs_diff": 1.1102230246251565e-16,
+    "cohorts": 18,
+    "unavailable_splits": {
+      "PEXP_BG14": 3,
+      "PEXP_FROZEN": 3,
+      "PEXP_MIX": 3,
+      "TPF_BG14": 3,
+      "TPF_FROZEN": 3,
+      "TPF_MIX": 3
+    }
+  },
+  "manifest_commit": "0a1a43b4d85503db3cb063b1966117e425bacc40",
+  "status": "post hoc; not a prospective or independent validation"
+}

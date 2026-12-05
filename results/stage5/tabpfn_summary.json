@@ -1,0 +1,139 @@
+{
+  "status": "post hoc, prediction-blind addendum: the linear outcomes of these cohorts were known; the TabPFN predictions were committed before any TabPFN result was computed",
+  "manifest_commit": "bb8931c1b33b626625175cb1b6dc461146d6522f",
+  "cohorts": 6,
+  "participants": 436,
+  "mean_ba": {
+    "FIXED": 0.646308342781557,
+    "MIX": 0.7051625094482237,
+    "BG14": 0.7374293745275889
+  },
+  "median_auroc": 0.8312748015873015,
+  "auroc_by_cohort": {
+    "E-MTAB-5790": 0.803819,
+    "E-MTAB-6593": 0.791667,
+    "GSE186582": 0.927347,
+    "GSE199906": 0.98,
+    "GSE215924": 0.85873,
+    "GSE68570": 0.75
+  },
+  "ranking_survives": true,
+  "material_cohorts": [
+    "E-MTAB-5790",
+    "E-MTAB-6593",
+    "GSE215924",
+    "GSE68570"
+  ],
+  "nonmaterial_cohorts": [
+    "GSE186582",
+    "GSE199906"
+  ],
+  "decision_rule": {
+    "MIX": {
+      "material_cohorts": [
+        "E-MTAB-5790",
+        "E-MTAB-6593",
+        "GSE215924",
+        "GSE68570"
+      ],
+      "median_R": 0.2321867321867322,
+      "harms": [],
+      "n_harms": 0,
+      "harm_allowance": 1,
+      "confirmed": false,
+      "evaluable": true,
+      "losses_any": [],
+      "losses_gt_0_05": [],
+      "abstained_or_failed": [
+        "E-MTAB-6593",
+        "GSE68570"
+      ]
+    },
+    "BG14": {
+      "material_cohorts": [
+        "E-MTAB-5790",
+        "E-MTAB-6593",
+        "GSE215924",
+        "GSE68570"
+      ],
+      "median_R": 0.41584766584766586,
+      "harms": [],
+      "n_harms": 0,
+      "harm_allowance": 1,
+      "confirmed": false,
+      "evaluable": true,
+      "losses_any": [],
+      "losses_gt_0_05": [],
+      "abstained_or_failed": []
+    }
+  },
+  "improved_by_criteria": {
+    "MIX": true,
+    "BG14": true
+  },
+  "category": "A",
+  "threshold_placement_share_material": {
+    "median": 0.4388888888888889,
+    "pooled": 0.44431060788565
+  },
+  "reference_panel": {
+    "cohorts": [
+      "E-MTAB-5790",
+      "GSE186582",
+      "GSE199906",
+      "GSE215924"
+    ],
+    "unavailable_splits": 0,
+    "mix_abstentions": 72
+  },
+  "model": "source-trained Crohn's-colon TabPFN v2",
+  "cross_model": {
+    "paired": {
+      "auroc": {
+        "difference": 0.006480772864701408,
+        "lower": -0.07337896825396824,
+        "upper": 0.08255787037037034,
+        "sign_flip_p": 0.875
+      },
+      "ba_FIXED": {
+        "difference": 0.07399352796674225,
+        "lower": 0.006238425925925921,
+        "upper": 0.13392455593348448,
+        "sign_flip_p": 0.125
+      },
+      "ba_MIX": {
+        "difference": -0.01480513038548753,
+        "lower": -0.12497519841269844,
+        "upper": 0.0859005810657595,
+        "sign_flip_p": 0.84375
+      },
+      "ba_BG14": {
+        "difference": 0.0030751606198034707,
+        "lower": -0.0695684523809524,
+        "upper": 0.0532175925925926,
+        "sign_flip_p": 0.9375
+      }
+    },
+    "reference_panel": {
+      "FIXED": {
+        "difference": 0.10201775073115679,
+        "lower": 0.028933687469436337,
+        "upper": 0.16375257644451752,
+        "sign_flip_p": 0.25
+      },
+      "MIX": {
+        "difference": 0.09189467781679489,
+        "lower": 0.03537561143170581,
+        "upper": 0.1346374167236878,
+        "sign_flip_p": 0.125
+      },
+      "BG14": {
+        "difference": 0.027885156018623458,
+        "lower": -0.10348040347725154,
+        "upper": 0.11093128312808428,
+        "sign_flip_p": 0.75
+      }
+    },
+    "median_score_spearman": 0.7194187601461741
+  }
+}

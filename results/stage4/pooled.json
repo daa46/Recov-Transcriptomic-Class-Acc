@@ -1,0 +1,45 @@
+{
+  "analysis_status": "posthoc_stage4",
+  "n_cohorts": 15,
+  "hierarchical_replicates": 10000,
+  "draws_per_cohort": 2000,
+  "mean_delta_ba_all": 0.09046758796758796,
+  "mean_delta_ba_all_95ci": [
+    0.012222222222222223,
+    0.16666720085470083
+  ],
+  "n_material": 6,
+  "mean_delta_ba_material": 0.21336233211233205,
+  "mean_delta_ba_material_95ci": [
+    0.06759259259259259,
+    0.34861200142450144
+  ],
+  "improved_gt_0.02": 7,
+  "unchanged": 8,
+  "worsened_lt_-0.02": 0,
+  "sign_test_p_two_sided": 0.015625,
+  "R_by_cohort": {
+    "GSE230113": 0.6667,
+    "GSE261086": 1.0,
+    "GSE266325": 0.4,
+    "GSE280414": 1.0,
+    "GSE36807": 0.6905,
+    "GSE74697": 0.9444
+  },
+  "median_R_material": 0.8174603174603174,
+  "median_R_material_95ci": [
+    0.5333333333333332,
+    1.0
+  ],
+  "mean_R_material": 0.7835978835978836,
+  "mean_R_material_95ci": [
+    0.5928571428571429,
+    0.9391534391534392
+  ],
+  "pooled_R_material": 0.8020904057452687,
+  "pooled_R_material_95ci": [
+    0.357719652159661,
+    0.9603665903197621
+  ],
+  "per_cohort_intervals_reproduce_one_shot": true
+}

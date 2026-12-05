@@ -1,0 +1,66 @@
+{
+  "analysis_status": "posthoc_stage3",
+  "coverage_material": "12/15",
+  "coverage_all": "19/22",
+  "fallback_cohorts": [
+    "GSE256050",
+    "GSE42911",
+    "GSE97012"
+  ],
+  "fallback_delta_ba": {
+    "GSE256050": 0.0,
+    "GSE42911": 0.0,
+    "GSE97012": 0.0
+  },
+  "fallback_never_changes_ba": true,
+  "MIX_acted_material": {
+    "n_cohorts": 12,
+    "cohorts": [
+      "GSE109142",
+      "GSE114527",
+      "GSE117993",
+      "GSE128682",
+      "GSE182740",
+      "GSE193677",
+      "GSE232127",
+      "GSE243625",
+      "GSE5667",
+      "GSE75890",
+      "GSE83687",
+      "GSE9452"
+    ],
+    "R_by_cohort": {
+      "GSE109142": 0.9554,
+      "GSE114527": 1.0,
+      "GSE117993": 0.8921,
+      "GSE128682": 1.0,
+      "GSE182740": 1.0,
+      "GSE193677": 0.9605,
+      "GSE232127": 0.8947,
+      "GSE243625": 0.8571,
+      "GSE5667": 0.8333,
+      "GSE75890": 1.0,
+      "GSE83687": 0.3864,
+      "GSE9452": 1.0
+    },
+    "median_R": 0.9579969824327579,
+    "median_R_95ci": [
+      0.8746055651176134,
+      1.0
+    ],
+    "mean_R": 0.8983032422419147,
+    "mean_R_95ci": [
+      0.7911356946393435,
+      0.9699143981790707
+    ],
+    "pooled_R": 0.9273115275978951,
+    "pooled_R_95ci": [
+      0.7890291591268288,
+      0.9761793657529082
+    ]
+  },
+  "harms_gt_0.05_acted_nonmaterial": {
+    "GSE178753": 0.1
+  },
+  "n_acted_nonmaterial": 7
+}

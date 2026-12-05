@@ -1,0 +1,7 @@
+task,accession,platform,n_samples,n_gene_list,n_finite_in_all_samples,coverage,source
+psoriasis_skin,GSE13355,GPL570,122,18649,18649,1.0,counted in data/processed/stage4/psoriasis_skin.csv.gz; platform from docs/revision/newdisease_feasibility_screen.csv
+psoriasis_skin,GSE201827,GPL570,87,18649,18649,1.0,counted in data/processed/stage4/psoriasis_skin.csv.gz; platform from docs/revision/newdisease_feasibility_screen.csv
+psoriasis_skin,GSE212836,GPL11154,80,18649,18649,1.0,counted in data/processed/stage4/psoriasis_skin.csv.gz; platform from docs/revision/newdisease_feasibility_screen.csv
+cd_colon,GSE126124,GPL6244,56,17880,17880,1.0,counted in data/processed/stage4/cd_colon.csv.gz; platform from docs/revision/newdisease_feasibility_screen.csv
+cd_colon,GSE166925,GPL20301,55,17880,17880,1.0,counted in data/processed/stage4/cd_colon.csv.gz; platform from docs/revision/newdisease_feasibility_screen.csv
+cd_colon,GSE221161,GPL24676,102,17880,17880,1.0,counted in data/processed/stage4/cd_colon.csv.gz; platform from docs/revision/newdisease_feasibility_screen.csv

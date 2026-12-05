@@ -1,0 +1,27 @@
+{
+  "status": "post hoc; saved TabPFN logits of the original run; whole-cohort BG14 with the Stage-3/4 seed rule",
+  "cohorts": 5,
+  "participants": 158,
+  "mean_ba": {
+    "fixed": 0.8377645502645501,
+    "mix": 0.941468253968254,
+    "bg14": 0.9268849206349206
+  },
+  "gains": {
+    "mix": {
+      "gain": 0.10370370370370371,
+      "interval": [
+        -0.0037037037037036757,
+        0.24722222222222223
+      ]
+    },
+    "bg14": {
+      "gain": 0.08912037037037038,
+      "interval": [
+        -0.0037037037037036757,
+        0.21874999999999994
+      ]
+    }
+  },
+  "reproduction_of_saved_fixed_and_mix_max_abs_diff": 0.0
+}
